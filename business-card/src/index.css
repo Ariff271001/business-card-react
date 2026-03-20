@@ -1,0 +1,106 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #23252c;
+  color: white;
+  font-family: 'Inter',sans-serif;
+  height: 100vh;
+}
+
+.container {
+  width: 70%;
+  background-color: #1a1b21;
+  margin: 2em auto;
+  border-radius: 1em;
+  padding-top: 2em;
+}
+
+.info-container > h1 {
+  font-size: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+  margin: 1em 0 .4em 0;
+}
+
+.info-container > p {
+  font-size: 0.8rem;
+  text-align: center;
+  color: #F3BF99;
+  margin: 0 0 2em;
+}
+
+.profile-img {
+  width: 25%;
+  display: block;
+  margin:  auto;
+  border-radius: 5px;
+}
+
+.btn-container {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  padding: .3em 2em;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+}
+
+/* Email Button */
+.btn-email {
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #ccc;
+}
+
+/* LinkedIn Button */
+.btn-linkedin {
+  background-color: #0a66c2;
+  color: #ffffff;
+}
+
+/* GitHub Button */
+.btn-github {
+  background-color: #24292e;
+  color: #ffffff;
+}
+
+i{
+  padding-right: .5em;
+}
+
+.about-container, .interests-container{
+  text-align: left;
+  margin: 2em 2.2em 1em;
+}
+
+.header {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.description {
+  font-size: .8rem;
+  margin: 1em 0;
+  line-height: 1.8em;
+}
+
+.footer-container{
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #161619;
+}
